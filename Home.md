@@ -3,7 +3,7 @@ Welcome to the Get-AllLogonTypes wiki!
 # Context 
 This script was written to help me audit a 20 year old domain that I had taken over that had not been kept up to date and had thousands of legacy user accounts and no documentation for what accounts required User Rights Assignments such as 'Log on as a batch job' and 'Log on as a service' etc.
 
-# Usage 
+# Script Process 
 This script in its default configuration queries every Windows Server in the domain and performs the following steps:
 1. Queries the Security Event Log for all 4624 events
 2. Creates a custom Object for each entry found and stores the following
@@ -23,12 +23,19 @@ This script in its default configuration queries every Windows Server in the dom
 5. Imports all the content from all servers files and combines that into a final .csv file that contains everything.
 
 # Notes 
+
+## PowerShell Core v7
 This script requires PowerShell Core v7
 This script utilizes the **-Parallel** feature of PS7's ForEach-Object cmdlet.
 
 Depending on your system RAM you can tune the **-ThrottleLimit** to process more servers in parallel. (Default **-ThrottleLimit** is **10**)
 
 Typically, I have seen the child PowerShell processes take around 600-800MB per server but depending on the size of the Security Log and the number 4624 events I have seen child ps processes take upward of 4GB of ram to process a server.
+
+## Servers that cannot be remote quried using PowerShell
+I have included an additional file that will create the same output .csv file for a server from a Security.evtx file if you have servers that cannot be remotely accessed with PowerShell.
+
+Copy any Security.evtx files to your management workstation/server, create the output files and then run the main script. The main script will then skip those inaccessible servers as the file already exists.
 
 # Windows Logon Types
 
