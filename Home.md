@@ -26,6 +26,7 @@ This script in its default configuration queries every Windows Server in the dom
 
 ## PowerShell Core v7
 This script requires PowerShell Core v7
+
 This script utilizes the **-Parallel** feature of PS7's ForEach-Object cmdlet.
 
 Depending on your system RAM you can tune the **-ThrottleLimit** to process more servers in parallel. (Default **-ThrottleLimit** is **10**)
