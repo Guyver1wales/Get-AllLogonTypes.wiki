@@ -19,7 +19,7 @@ This script in its default configuration queries every Windows Server in the dom
 **AccountDomain** of the logging on User/Computer
 
 3. Takes those results and filters them so that only unique entries remain
-4. Outputs those unique results to a csv file called "<servername>-logonTypes.csv"
+4. Outputs those unique results to a csv file called "servername-logonTypes.csv"
 5. Imports all the content from all servers files and combines that into a final .csv file that contains everything.
 
 # Notes 
