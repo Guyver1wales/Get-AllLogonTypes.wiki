@@ -9,7 +9,17 @@ Welcome to the Get-AllLogonTypes wiki!
 This script was written to help me audit a 20 year old domain that I had taken over that had not been kept up to date and had thousands of legacy user accounts and no documentation for what accounts required User Rights Assignments such as 'Log on as a batch job' and 'Log on as a service' etc.
 
 # Customise the Script to your needs
+## Servers to Query
+Modify Line 46
 
+## Modify location of servername-logonType.csv output files
+Modify Line 72 $folderPath variable
+
+## Modify the number of servers processed in parallel (System RAM dependant)
+Modify Line 70 -ThrottleLimit value
+
+## Modify the location of the final combined output .csv file
+Modify Line 125 $outputPath variable
 
 # Script Process 
 This script in its default configuration queries every Windows Server in the domain and performs the following steps:
