@@ -14,7 +14,7 @@ This script was written to help me audit a 20 year old domain that I had taken o
 ## Servers to Query
 Modify Line 54
 
-There is an additional commented out option to specify servers by name (for testing purposes etc)
+There is an additional commented out option on line 60 to specify servers by name (for testing purposes etc)
 
 ## Modify location of servername-logonType.csv output files
 Modify Line 80 $folderPath variable
