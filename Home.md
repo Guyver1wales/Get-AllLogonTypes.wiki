@@ -1,5 +1,8 @@
 Welcome to the Get-AllLogonTypes wiki!
 
+# Example Screenshots
+
+
 # Context 
 This script was written to help me audit a 20 year old domain that I had taken over that had not been kept up to date and had thousands of legacy user accounts and no documentation for what accounts required User Rights Assignments such as 'Log on as a batch job' and 'Log on as a service' etc.
 
