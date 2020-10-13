@@ -1,5 +1,7 @@
 Welcome to the Get-AllLogonTypes wiki!
 
+This script was written in VSCODE with the "Better Comments" extension and is best viewed in that environment for comment highlighting etc.
+
 # Example Screenshots
 ![example](https://github.com/Guyver1wales/Get-AllLogonTypes/blob/main/example.jpg)
 
