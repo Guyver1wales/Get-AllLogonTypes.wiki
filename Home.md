@@ -12,16 +12,18 @@ This script was written to help me audit a 20 year old domain that I had taken o
 
 # Customise the Script to your needs
 ## Servers to Query
-Modify Line 46
+Modify Line 54
+
+There is an additional commented out option to specify servers by name (for testing purposes etc)
 
 ## Modify location of servername-logonType.csv output files
-Modify Line 72 $folderPath variable
+Modify Line 80 $folderPath variable
 
 ## Modify the number of servers processed in parallel (System RAM dependant)
-Modify Line 70 -ThrottleLimit value
+Modify Line 78 -ThrottleLimit value
 
 ## Modify the location of the final combined output .csv file
-Modify Line 125 $outputPath variable
+Modify Line 133 $outputPath variable
 
 # Script Process 
 This script in its default configuration queries every Windows Server in the domain and performs the following steps:
