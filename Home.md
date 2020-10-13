@@ -32,7 +32,7 @@ Depending on your system RAM you can tune the **-ThrottleLimit** to process more
 
 Typically, I have seen the child PowerShell processes take around 600-800MB per server but depending on the size of the Security Log and the number 4624 events I have seen child ps processes take upward of 4GB of ram to process a server.
 
-## Servers that cannot be remote quried using PowerShell
+## Servers that cannot be remote queried using PowerShell
 I have included an additional file that will create the same output .csv file for a server from a Security.evtx file if you have servers that cannot be remotely accessed with PowerShell.
 
 Copy any Security.evtx files to your management workstation/server, create the output files and then run the main script. The main script will then skip those inaccessible servers as the file already exists.
