@@ -45,7 +45,9 @@ This script in its default configuration queries every Windows Server in the dom
 # Notes 
 
 ## PowerShell Core v7
-This script requires PowerShell Core v7
+This script requires PowerShell Core v7 ONLY on the machine you run the script from.
+
+This script is successful against Server 2008 R2, Server 2012/2012 R2, 2016 and 2019.
 
 This script utilizes the **-Parallel** feature of PS7's ForEach-Object cmdlet.
 
