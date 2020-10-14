@@ -5,6 +5,8 @@ This script was written in VSCODE with the "Better Comments" extension and is be
 # Example Screenshots
 ![example](https://github.com/Guyver1wales/Get-AllLogonTypes/blob/main/example.jpg)
 
+![example3](https://github.com/Guyver1wales/Get-AllLogonTypes/blob/main/example3.jpg)
+
 ![example2](https://github.com/Guyver1wales/Get-AllLogonTypes/blob/main/example2.jpg)
 
 # Context 
