@@ -52,6 +52,7 @@ Typically, I have seen the child PowerShell processes take around 600-800MB per 
 For testing this was tested against 275 domain servers all with a Security Event log size of 512MB, using a ThrottleLimit of 10.
 
 **275 servers (512MB log) = 35 hours**
+
 Average processing time per server = 76 minutes (again for a 512MB Security log size)
 
 ## Servers that cannot be remote queried using PowerShell
