@@ -30,7 +30,7 @@ Modify Line 133 $outputPath variable
 # Script Process 
 This script in its default configuration queries every Windows Server in the domain and performs the following steps:
 1. Queries the Security Event Log for all 4624 events
-1. Creates a custom Object for each entry found and stores the following
+1. Creates a custom Object for each entry found
 1. Takes those results and filters them so that only unique entries remain
 1. Outputs those unique results to a csv file called "servername-logonTypes.csv"
 1. Imports all the content from all servers files and combines that into a final .csv file that contains everything.
